@@ -1,0 +1,111 @@
+<!DOCTYPE html>  <!--index.html--> 
+<html lang="en">    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> Via's Personal Dashboard</title>
+        <link rel="stylesheet" href="style.css"> <!--Link connects to my CSS file-->
+    </head>
+    <body>
+        <h1>Welcome to Via's Personal Dashboard</h1> 
+        <section id="profile-card">
+            
+            <h2>Profile Card</h2>
+            <ul> 
+               <li><p id="display-name">Name: Jamie Ho</p></li> 
+                <li><p id="display-email">Email: jamieho@gmail.com</p></li>
+                <li><p id="display-favorite-color">Favorite Color: light-blue</p></li>
+            </ul>
+        </section>
+
+        <h2>Update Profile</h2>
+        
+        <form id="update-profile-form" novalidate> 
+            <ul> 
+                <li>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name">
+                </li>
+                <li>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email">
+                </li>
+                <li> 
+                    <label for="favorite-color">Favorite Color:</label>
+                    <input type="text" id="favorite-color"> 
+                </li>
+            </ul>
+            <button type="submit">Update Profile</button>
+        </form>
+
+        <!--Profile feedback message--> 
+        <p id="profile-message" role="status"></p>
+
+        <!-- To-Do List Section --> 
+        <section id="todo-section"> 
+            <h2>To-Do List</h2>
+        
+            <form id="task-form">
+                <label for="task-name">New Task:</label>
+                <input type="text" id="task-name" placeholder="Enter a task">
+            <button type="submit">Add Task</button>
+            </form>
+
+            <p id="task-message" role="status"></p>
+
+            <!-- Filter and sort tasks  -->
+             <label for="task-filter">Filter Tasks:</label>
+             <select id="task-filter">
+                <option value="all">All Tasks</option> 
+                <option value="pending">Pending Tasks</option>
+                <option value="completed">Completed Tasks</option>
+            </select> 
+
+            <button type="button" id="sort-tasks">Sort Tasks</button>
+            
+            <!-- Task List Display -->
+             <ul id="task-list"></ul>
+
+            <!-- JSON storage -->
+            <button type="button" id="save-data">Save Data</button>
+            <button type="button" id="load-data">Load Data</button>
+
+            <p id="storage-message" role="status"></p>
+        </section> 
+
+<!-- Project 3 - Fetched Data Section -->
+<section id="fetched-data-section">
+    <h2>Fetched Data</h2>
+
+    <button type="button" id="view-posts">View All Posts</button>
+    <button type="button" id="clear-posts">Clear Posts</button>
+
+    <p id="api-message" role="status"></p>
+
+    <div id="posts-list"></div>
+</section> 
+
+<!-- User-created posts section -->
+<section id="user-data-section">
+    <h2>Create a Post</h2>
+
+    <form id="post-form">
+        <label for="post-title">Title:</label>
+        <input type="text" id="post-title">
+
+        <label for="post-body">Description:</label>
+        <textarea id="post-body"></textarea>
+
+        <button type="submit" id="save-post">Save Post</button>
+    </form>
+
+    <p id="save-message" role="status"></p>
+
+    <h2>Saved Posts</h2>
+    <div id="saved-posts"></div>
+</section>
+<script src="app.js"></script>
+<script src="dashboard_project_vi.js"></script>
+
+</body>
+</html>
